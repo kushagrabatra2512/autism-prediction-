@@ -44,7 +44,7 @@ After training, the model is serialized using `pickle` and integrated into the F
 
 ```bash
 # Clone the repository
-git clone https://github.com/kushagrabatra/autism-prediction-.git
+git clone https://kushagrabatra2512.github.io
 cd autism-prediction-
 
 # Create and activate a virtual environment
